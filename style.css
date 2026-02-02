@@ -1,0 +1,11 @@
+/* Step 3: Basic image styling */
+img.lazy {
+  display: block;           /* ensures no extra inline space */
+  width: 100%;              /* full width */
+  height: 200px;            /* reserve vertical space */
+  background-color: #c1c1c1; /* light gray placeholder */
+  object-fit: cover;        /* keep image aspect ratio */
+  margin-bottom: 20px;      /* space between images */
+  transition: opacity 0.5s ease; /* optional fade-in effect */
+  opacity: 0;               /* start hidden, fade in later */
+}
